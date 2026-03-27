@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blaze Dance School｜仙台 黒松・旭ヶ丘のダンス教室</title>
+  <meta name="description" content="仙台市黒松・旭ヶ丘エリアの子ども向けダンススクール「Blaze」。現役保育士が基礎から丁寧に指導。未就学児〜小学生対象。月謝4,000円。無料体験レッスン受付中！" />
+  <meta name="keywords" content="仙台 ダンススクール Blaze, 黒松 ダンス教室, 旭ヶ丘 ダンス, 子ども ダンス 仙台, ヒップホップ 子供 仙台, 仙台 キッズダンス" />
+  <meta property="og:title" content="Blaze Dance School｜仙台 黒松・旭ヶ丘のダンス教室" />
+  <meta property="og:description" content="現役保育士が教える、基礎から楽しく学べるダンススクール。無料体験レッスン受付中！" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blaze: {
+              red: '#C0392B',
+              orange: '#E8721A',
+              amber: '#F4A623',
+              dark: '#1a1a1a',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .fire-gradient {
+      background: linear-gradient(135deg, #C0392B 0%, #E8721A 50%, #F4A623 100%);
+    }
+
+    .fire-text {
+      background: linear-gradient(135deg, #C0392B, #E8721A, #F4A623);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-divider {
+      width: 48px;
+      height: 4px;
+      background: linear-gradient(90deg, #C0392B, #F4A623);
+      border-radius: 2px;
+    }
+
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+    }
+
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #C0392B, #F4A623);
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+
+    .hero-bg {
+      background: linear-gradient(160deg, #1a1a1a 0%, #2c2c2c 60%, #1a1a1a 100%);
+    }
+
+    .photo-grid img {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in-up { animation: fadeInUp 0.7s ease forwards; }
+    .delay-1 { animation-delay: 0.15s; opacity: 0; }
+    .delay-2 { animation-delay: 0.3s;  opacity: 0; }
+    .delay-3 { animation-delay: 0.45s; opacity: 0; }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- ========== NAVIGATION ========== -->
+  <header id="top" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <img src="images/blaze-logo.png" alt="Blaze Dance School ロゴ" class="h-9 w-auto" />
+        <span class="font-black text-lg tracking-wider text-blaze-dark hidden sm:block">BLAZE</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+        <a href="#features" class="nav-link hover:text-blaze-red transition-colors">特徴</a>
+        <a href="#lesson"   class="nav-link hover:text-blaze-red transition-colors">レッスン</a>
+        <a href="#gallery"  class="nav-link hover:text-blaze-red transition-colors">ギャラリー</a>
+        <a href="#access"   class="nav-link hover:text-blaze-red transition-colors">アクセス</a>
+        <a href="#contact"  class="fire-gradient text-white text-sm font-bold px-4 py-2 rounded-full transition-opacity hover:opacity-90">
+          無料体験申込
+        </a>
+      </nav>
+      <!-- Mobile CTA -->
+      <a href="#contact" class="md:hidden fire-gradient text-white text-xs font-bold px-3 py-2 rounded-full">
+        無料体験
+      </a>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero-bg min-h-screen flex flex-col items-center justify-center text-center px-4 pt-14">
+    <div class="fade-in-up">
+      <img src="images/blaze-logo.png" alt="Blaze Dance School" class="w-32 sm:w-44 mx-auto mb-6 drop-shadow-2xl" />
+    </div>
+    <div class="fade-in-up delay-1">
+      <p class="text-blaze-amber text-xs sm:text-sm font-bold tracking-[0.2em] uppercase mb-3">Dance School</p>
+      <h1 class="text-white text-3xl sm:text-4xl md:text-5xl font-black leading-tight mb-4">
+        <span class="fire-text">BLAZE</span>
+      </h1>
+      <p class="text-gray-200 text-base sm:text-lg md:text-xl font-medium leading-relaxed max-w-lg mx-auto mb-2">
+        現役保育士が教える、<br class="sm:hidden" />基礎から楽しく学べる
+      </p>
+      <p class="text-white text-xl sm:text-2xl font-black mb-8">
+        仙台のキッズダンススクール
+      </p>
+    </div>
+    <div class="fade-in-up delay-2 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="#contact" class="fire-gradient text-white font-bold px-8 py-4 rounded-full text-base shadow-lg hover:opacity-90 transition-opacity">
+        無料体験レッスンに申し込む
+      </a>
+      <a href="#features" class="border-2 border-white/40 text-white font-medium px-8 py-4 rounded-full text-base hover:bg-white/10 transition-colors">
+        スクールの特徴を見る
+      </a>
+    </div>
+    <div class="fade-in-up delay-3 mt-16 text-gray-400 text-xs">
+      <p>仙台市黒松・旭ヶ丘エリア ／ 毎週火曜日開講</p>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-gray-500">
+      <span class="text-xs tracking-widest">SCROLL</span>
+      <div class="w-px h-8 bg-gradient-to-b from-gray-500 to-transparent"></div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section id="features" class="py-20 px-4 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-blaze-red text-xs font-bold tracking-[0.25em] uppercase mb-2">Features</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mb-4">Blazeの<span class="fire-text">3つの強み</span></h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <!-- Feature 1 -->
+        <div class="card-hover bg-gray-50 rounded-2xl p-6 text-center border border-gray-100">
+          <div class="w-14 h-14 fire-gradient rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl font-black shadow-md">
+            01
+          </div>
+          <h3 class="font-black text-lg text-gray-900 mb-3">基礎から丁寧に指導</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            ダンス未経験でも大丈夫。ステップの基礎からリズム感の養い方まで、一人ひとりのペースに合わせてレッスンします。
+          </p>
+          <p class="mt-3 text-blaze-red text-xs font-bold">初心者でも安心！</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="card-hover bg-gray-50 rounded-2xl p-6 text-center border border-gray-100">
+          <div class="w-14 h-14 fire-gradient rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl font-black shadow-md">
+            02
+          </div>
+          <h3 class="font-black text-lg text-gray-900 mb-3">現役保育士が担当</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            子どもの発達や気持ちを理解するプロが教えるから、楽しく安全にレッスンが受けられます。保護者の方もご安心ください。
+          </p>
+          <p class="mt-3 text-blaze-red text-xs font-bold">子育てのプロが指導</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="card-hover bg-gray-50 rounded-2xl p-6 text-center border border-gray-100">
+          <div class="w-14 h-14 fire-gradient rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl font-black shadow-md">
+            03
+          </div>
+          <h3 class="font-black text-lg text-gray-900 mb-3">豊富なステージ経験</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            年3〜5回のイベント・発表会に参加。本番の舞台に立つ経験が、子どもたちの自信と成長につながります。
+          </p>
+          <p class="mt-3 text-blaze-red text-xs font-bold">年3〜5回の舞台経験</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-blaze-red text-xs font-bold tracking-[0.25em] uppercase mb-2">Gallery</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mb-4">レッスン・イベントの<span class="fire-text">様子</span></h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="photo-grid grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden aspect-square md:aspect-auto md:h-64">
+          <img src="images/blaze1.jpg" alt="Blaze ステージイベント STARLIGHT ECHOES 2025" class="rounded-2xl" />
+        </div>
+        <div class="rounded-2xl overflow-hidden aspect-square">
+          <img src="images/blaze2.jpg" alt="Blaze ダンスチーム 仙台" class="rounded-2xl" />
+        </div>
+        <div class="rounded-2xl overflow-hidden aspect-square">
+          <img src="images/blaze3.jpg" alt="Blaze ガールズヒップホップ" class="rounded-2xl" />
+        </div>
+        <div class="col-span-2 rounded-2xl overflow-hidden" style="aspect-ratio:2/1;">
+          <img src="images/blaze4.jpg" alt="Blaze レッスン風景 ダンス教室" class="rounded-2xl" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LESSON & PRICE ========== -->
+  <section id="lesson" class="py-20 px-4 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-blaze-red text-xs font-bold tracking-[0.25em] uppercase mb-2">Lesson & Price</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mb-4">レッスン内容<span class="fire-text">・料金</span></h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Lesson Info -->
+        <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+          <h3 class="font-black text-lg text-gray-900 mb-5 flex items-center gap-2">
+            <span class="w-1 h-5 fire-gradient rounded-full inline-block"></span>
+            レッスン詳細
+          </h3>
+          <dl class="space-y-4">
+            <div class="flex gap-4">
+              <dt class="text-gray-400 text-sm font-medium w-16 shrink-0">ジャンル</dt>
+              <dd class="text-gray-800 text-sm font-semibold">
+                ヒップホップ<br />
+                ガールズヒップホップ
+              </dd>
+            </div>
+            <div class="border-t border-gray-200"></div>
+            <div class="flex gap-4">
+              <dt class="text-gray-400 text-sm font-medium w-16 shrink-0">対象</dt>
+              <dd class="text-gray-800 text-sm font-semibold">未就学児〜小学生</dd>
+            </div>
+            <div class="border-t border-gray-200"></div>
+            <div class="flex gap-4">
+              <dt class="text-gray-400 text-sm font-medium w-16 shrink-0">日時</dt>
+              <dd class="text-gray-800 text-sm font-semibold">
+                毎週火曜日<br />
+                17:00〜18:00
+              </dd>
+            </div>
+            <div class="border-t border-gray-200"></div>
+            <div class="flex gap-4">
+              <dt class="text-gray-400 text-sm font-medium w-16 shrink-0">服装</dt>
+              <dd class="text-gray-800 text-sm">動きやすい服装・スニーカーをご用意ください</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Price -->
+        <div class="rounded-2xl p-6 hero-bg text-white flex flex-col justify-between">
+          <div>
+            <h3 class="font-black text-lg mb-5 flex items-center gap-2">
+              <span class="w-1 h-5 bg-blaze-amber rounded-full inline-block"></span>
+              月謝
+            </h3>
+            <div class="text-center py-6">
+              <p class="text-gray-400 text-sm mb-1">月謝（週1回）</p>
+              <p class="text-white text-6xl font-black">
+                ¥<span class="fire-text">4,000</span>
+              </p>
+              <p class="text-gray-400 text-sm mt-1">税込</p>
+            </div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-4 text-center">
+            <p class="text-blaze-amber font-bold text-sm">🎉 はじめての方は無料体験レッスン受付中！</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACCESS ========== -->
+  <section id="access" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-blaze-red text-xs font-bold tracking-[0.25em] uppercase mb-2">Access</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mb-4">アクセス<span class="fire-text">・会場</span></h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Main venue -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+          <div class="flex items-start gap-3 mb-4">
+            <div class="w-10 h-10 fire-gradient rounded-xl flex items-center justify-center text-white text-xs font-black shrink-0 shadow-md">
+              MAIN
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-medium">メイン会場</p>
+              <h3 class="font-black text-gray-900 text-base">黒松生協集会室</h3>
+            </div>
+          </div>
+          <div class="space-y-2 text-sm text-gray-600">
+            <p class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-blaze-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              仙台市北区黒松（黒松駅から徒歩1分）
+            </p>
+            <p class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-blaze-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              最寄駅：仙台市地下鉄南北線「黒松駅」
+            </p>
+          </div>
+          <div class="mt-4 bg-gray-50 rounded-xl p-3 text-xs text-gray-500">
+            <span class="font-bold text-blaze-red">★ 駅チカ1分！</span> アクセス抜群の会場です
+          </div>
+        </div>
+
+        <!-- Sub venue -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+          <div class="flex items-start gap-3 mb-4">
+            <div class="w-10 h-10 bg-gray-700 rounded-xl flex items-center justify-center text-white text-xs font-black shrink-0">
+              SUB
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-medium">サブ会場</p>
+              <h3 class="font-black text-gray-900 text-base">旭ヶ丘市民センター</h3>
+            </div>
+          </div>
+          <div class="space-y-2 text-sm text-gray-600">
+            <p class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              仙台市青葉区旭ヶ丘エリア
+            </p>
+            <p class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-gray-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              最寄駅：仙台市地下鉄東西線「旭ヶ丘駅」
+            </p>
+          </div>
+          <div class="mt-4 bg-gray-50 rounded-xl p-3 text-xs text-gray-500">
+            詳細はお問い合わせ時にご案内します
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA / CONTACT ========== -->
+  <section id="contact" class="py-20 px-4 hero-bg">
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="text-blaze-amber text-xs font-bold tracking-[0.25em] uppercase mb-4">Free Trial</p>
+      <h2 class="text-white text-2xl sm:text-3xl font-black leading-tight mb-4">
+        まずは<span class="fire-text">無料体験</span>から！<br />
+        お気軽にお問い合わせください
+      </h2>
+      <p class="text-gray-400 text-sm mb-10 leading-relaxed">
+        「どんな雰囲気か見てみたい」「子どもが楽しめるか不安…」<br class="hidden sm:block" />
+        そんな方もぜひ一度、無料体験レッスンにお越しください。
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-4 mb-10">
+        <!-- LINE -->
+        <a href="https://line.me/ti/p/blaze-sendai" class="group bg-[#06C755] hover:bg-[#05b34e] rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
+          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.92 2 10.76c0 3.13 1.89 5.87 4.75 7.51-.19.72-.71 2.56-.81 2.96-.13.5.19.49.4.36.17-.1 2.69-1.78 3.78-2.5.62.09 1.25.14 1.88.14 5.52 0 10-3.92 10-8.76C22 5.92 17.52 2 12 2z"/></svg>
+          <div>
+            <p class="font-bold text-sm">公式LINE</p>
+            <p class="text-xs opacity-80">@blaze-sendai</p>
+          </div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:info@blaze-sendai.example.com" class="group bg-gray-700 hover:bg-gray-600 rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <div>
+            <p class="font-bold text-sm">メール</p>
+            <p class="text-xs opacity-80 break-all">info@blaze-sendai.example.com</p>
+          </div>
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:0901234-5678" class="group bg-gray-700 hover:bg-gray-600 rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <div>
+            <p class="font-bold text-sm">電話</p>
+            <p class="text-xs opacity-80">090-1234-5678</p>
+          </div>
+        </a>
+      </div>
+
+      <p class="text-gray-500 text-xs">
+        お問い合わせ受付時間：平日 10:00〜18:00<br />
+        ※体験レッスンは無料です。入会の強制等は一切ございません。
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-blaze-dark text-gray-500 py-8 px-4 text-center">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex items-center justify-center gap-3 mb-4">
+        <img src="images/blaze-logo.png" alt="Blaze" class="h-8 w-auto opacity-80" />
+        <span class="text-white font-black text-base tracking-wider">BLAZE</span>
+      </div>
+      <p class="text-xs mb-2">仙台市のキッズダンススクール ／ 黒松・旭ヶ丘エリア</p>
+      <p class="text-xs mb-4">毎週火曜日 17:00〜18:00 ／ 月謝4,000円</p>
+      <nav class="flex flex-wrap justify-center gap-4 text-xs mb-6">
+        <a href="#features" class="hover:text-white transition-colors">特徴</a>
+        <a href="#lesson"   class="hover:text-white transition-colors">レッスン・料金</a>
+        <a href="#gallery"  class="hover:text-white transition-colors">ギャラリー</a>
+        <a href="#access"   class="hover:text-white transition-colors">アクセス</a>
+        <a href="#contact"  class="hover:text-white transition-colors">お問い合わせ</a>
+      </nav>
+      <p class="text-xs">&copy; 2025 Blaze Dance School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="scrollTopBtn"
+    onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    class="fixed bottom-6 right-4 w-10 h-10 fire-gradient rounded-full text-white shadow-lg flex items-center justify-center opacity-0 transition-opacity duration-300 hover:opacity-90"
+    aria-label="トップへ戻る">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <script>
+    // Scroll to top button visibility
+    const btn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+      btn.style.opacity = window.scrollY > 300 ? '1' : '0';
+      btn.style.pointerEvents = window.scrollY > 300 ? 'auto' : 'none';
+    });
+
+    // Intersection Observer for fade-in animations on features/cards
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          entry.target.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.card-hover').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
