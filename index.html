@@ -122,36 +122,39 @@
   </header>
 
   <!-- ========== HERO ========== -->
-  <section class="hero-bg min-h-screen flex flex-col items-center justify-center text-center px-4 pt-14">
-    <div class="fade-in-up">
-      <img src="images/blaze-logo.png" alt="Blaze Dance School" class="w-32 sm:w-44 mx-auto mb-6 drop-shadow-2xl" />
-    </div>
-    <div class="fade-in-up delay-1">
-      <p class="text-blaze-amber text-xs sm:text-sm font-bold tracking-[0.2em] uppercase mb-3">Dance School</p>
-      <h1 class="text-white text-3xl sm:text-4xl md:text-5xl font-black leading-tight mb-4">
-        <span class="fire-text">BLAZE</span>
-      </h1>
-      <p class="text-gray-200 text-base sm:text-lg md:text-xl font-medium leading-relaxed max-w-lg mx-auto mb-2">
-        現役保育士が教える、<br class="sm:hidden" />基礎から楽しく学べる
-      </p>
-      <p class="text-white text-xl sm:text-2xl font-black mb-8">
-        仙台のキッズダンススクール
-      </p>
-    </div>
-    <div class="fade-in-up delay-2 flex flex-col sm:flex-row gap-3 justify-center">
-      <a href="#contact" class="fire-gradient text-white font-bold px-8 py-4 rounded-full text-base shadow-lg hover:opacity-90 transition-opacity">
-        無料体験レッスンに申し込む
-      </a>
-      <a href="#features" class="border-2 border-white/40 text-white font-medium px-8 py-4 rounded-full text-base hover:bg-white/10 transition-colors">
-        スクールの特徴を見る
-      </a>
-    </div>
-    <div class="fade-in-up delay-3 mt-16 text-gray-400 text-xs">
-      <p>仙台市黒松・旭ヶ丘エリア ／ 毎週火曜日開講</p>
+  <section class="hero-bg min-h-screen flex flex-col text-center px-4 pt-28 sm:pt-14">
+    <!-- メインコンテンツ -->
+    <div class="flex-1 flex flex-col items-center justify-center">
+      <div class="fade-in-up">
+        <img src="images/blaze-logo.png" alt="Blaze Dance School" class="w-32 sm:w-44 mx-auto mb-6 drop-shadow-2xl" />
+      </div>
+      <div class="fade-in-up delay-1">
+        <p class="text-blaze-amber text-xs sm:text-sm font-bold tracking-[0.2em] uppercase mb-3">Dance School</p>
+        <h1 class="text-white text-3xl sm:text-4xl md:text-5xl font-black leading-tight mb-4">
+          <span class="fire-text">BLAZE</span>
+        </h1>
+        <p class="text-gray-200 text-base sm:text-lg md:text-xl font-medium leading-relaxed max-w-lg mx-auto mb-2">
+          現役保育士が教える、<br class="sm:hidden" />基礎から楽しく学べる
+        </p>
+        <p class="text-white text-xl sm:text-2xl font-black mb-8">
+          仙台のキッズダンススクール
+        </p>
+      </div>
+      <div class="fade-in-up delay-2 flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="#contact" class="fire-gradient text-white font-bold px-8 py-4 rounded-full text-base shadow-lg hover:opacity-90 transition-opacity">
+          無料体験レッスンに申し込む
+        </a>
+        <a href="#features" class="border-2 border-white/40 text-white font-medium px-8 py-4 rounded-full text-base hover:bg-white/10 transition-colors">
+          スクールの特徴を見る
+        </a>
+      </div>
+      <div class="fade-in-up delay-3 mt-16 text-gray-400 text-xs">
+        <p>仙台市黒松・旭ヶ丘エリア ／ 毎週火曜日開講</p>
+      </div>
     </div>
 
     <!-- Scroll indicator -->
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-gray-500">
+    <div class="flex flex-col items-center gap-1 text-gray-500 py-8">
       <span class="text-xs tracking-widest">SCROLL</span>
       <div class="w-px h-8 bg-gradient-to-b from-gray-500 to-transparent"></div>
     </div>
@@ -378,31 +381,13 @@
         そんな方もぜひ一度、無料体験レッスンにお越しください。
       </p>
 
-      <div class="grid sm:grid-cols-3 gap-4 mb-10">
+      <div class="flex justify-center mb-10">
         <!-- LINE -->
-        <a href="https://line.me/ti/p/blaze-sendai" class="group bg-[#06C755] hover:bg-[#05b34e] rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
-          <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.92 2 10.76c0 3.13 1.89 5.87 4.75 7.51-.19.72-.71 2.56-.81 2.96-.13.5.19.49.4.36.17-.1 2.69-1.78 3.78-2.5.62.09 1.25.14 1.88.14 5.52 0 10-3.92 10-8.76C22 5.92 17.52 2 12 2z"/></svg>
-          <div>
-            <p class="font-bold text-sm">公式LINE</p>
-            <p class="text-xs opacity-80">@blaze-sendai</p>
-          </div>
-        </a>
-
-        <!-- Email -->
-        <a href="mailto:info@blaze-sendai.example.com" class="group bg-gray-700 hover:bg-gray-600 rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
-          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          <div>
-            <p class="font-bold text-sm">メール</p>
-            <p class="text-xs opacity-80 break-all">info@blaze-sendai.example.com</p>
-          </div>
-        </a>
-
-        <!-- Phone -->
-        <a href="tel:0901234-5678" class="group bg-gray-700 hover:bg-gray-600 rounded-2xl p-5 flex flex-col items-center gap-3 text-white transition-colors">
-          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-          <div>
-            <p class="font-bold text-sm">電話</p>
-            <p class="text-xs opacity-80">090-1234-5678</p>
+        <a href="https://lin.ee/6r5mog1" target="_blank" rel="noopener noreferrer" class="group bg-[#06C755] hover:bg-[#05b34e] rounded-2xl px-10 py-6 flex flex-col items-center gap-3 text-white transition-colors shadow-lg">
+          <svg class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.92 2 10.76c0 3.13 1.89 5.87 4.75 7.51-.19.72-.71 2.56-.81 2.96-.13.5.19.49.4.36.17-.1 2.69-1.78 3.78-2.5.62.09 1.25.14 1.88.14 5.52 0 10-3.92 10-8.76C22 5.92 17.52 2 12 2z"/></svg>
+          <div class="text-center">
+            <p class="font-bold text-base">公式LINEで申し込む</p>
+            <p class="text-xs opacity-80 mt-1">「友だち追加」をしてから、トーク画面で「無料体験希望」とメッセージをお送りください。担当の講師より、折り返し詳細をご連絡いたします。</p>
           </div>
         </a>
       </div>
